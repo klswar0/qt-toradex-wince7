@@ -48,10 +48,12 @@ cd ..\qt-toradex-build-5.1
 
 ..\build-scripts\4.copy-missing-sources.bat
 ```
+> [!NOTE]
+> If `3.configure-qt.bat` fails with an unexpected precompiled header error (fatal error C1859), try installing [KB976656](https://content.legacyupdate.net/support.microsoft.com/kb/976656/).
 
 ## Build Qt5Core, Qt5V8, Qt5Quick
 ```cmd
-nmake module-qbase
+nmake module-qtbase
 ```
 
 ```cmd
